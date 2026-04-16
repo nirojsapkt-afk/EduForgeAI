@@ -1,0 +1,152 @@
+{
+  "theme": "dark",
+  "archetype": "Archetype 7: Electric & Neon (Adapted for Modern SaaS)",
+  "rationale": "The user explicitly requested a 'dark, purple, blue gradient modern UI'. We are adapting the neon archetype for a highly polished, professional SaaS tool (EduForge AI) aimed at educators. We'll use a deep, almost black indigo as the canvas, and use the purple/blue gradients with purpose (active states, CTA, subtle glowing borders) to avoid looking like a generic 2010s template. We prioritize content legibility and sophisticated surfaces.",
+  "typography": {
+    "primary_font": "Outfit",
+    "secondary_font": "Manrope",
+    "font_pairings": {
+      "headings": {
+        "family": "Outfit, sans-serif",
+        "weight": "font-bold",
+        "tracking": "tracking-tight",
+        "color": "text-white"
+      },
+      "body": {
+        "family": "Manrope, sans-serif",
+        "weight": "font-normal",
+        "tracking": "tracking-normal",
+        "color": "text-slate-300"
+      },
+      "labels": {
+        "family": "Manrope, sans-serif",
+        "weight": "font-semibold",
+        "tracking": "tracking-wider",
+        "transform": "uppercase",
+        "size": "text-xs",
+        "color": "text-indigo-400"
+      }
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl leading-none",
+      "h2": "text-3xl sm:text-4xl leading-tight",
+      "h3": "text-2xl sm:text-3xl leading-snug",
+      "h4": "text-xl sm:text-2xl leading-snug",
+      "body": "text-base sm:text-lg leading-relaxed",
+      "small": "text-sm leading-normal"
+    }
+  },
+  "colors": {
+    "background": {
+      "page": "bg-[#09090B]",
+      "surface": "bg-[#111115]",
+      "surface_elevated": "bg-[#1A1A22]"
+    },
+    "gradients": {
+      "primary": "bg-gradient-to-r from-violet-600 to-blue-500",
+      "primary_hover": "bg-gradient-to-r from-violet-500 to-blue-400",
+      "border_glow": "bg-gradient-to-r from-violet-600/50 to-blue-500/50",
+      "text": "bg-gradient-to-r from-violet-400 to-blue-300 bg-clip-text text-transparent"
+    },
+    "text": {
+      "primary": "text-white",
+      "secondary": "text-slate-400",
+      "muted": "text-slate-500",
+      "accent": "text-violet-400"
+    },
+    "borders": {
+      "subtle": "border-white/5",
+      "active": "border-violet-500/50"
+    },
+    "shadows": {
+      "glow": "shadow-[0_0_15px_rgba(124,58,237,0.2)]",
+      "glow_strong": "shadow-[0_0_30px_rgba(124,58,237,0.4)]"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous Spacing, Grid Rigidity, Sidebar Navigation focus",
+    "sidebar": {
+      "width": "w-64",
+      "collapse_on_mobile": true,
+      "style": "border-r border-white/5 bg-[#09090B]"
+    },
+    "dashboard_grid": {
+      "type": "bento",
+      "classes": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+    },
+    "generator_layout": {
+      "type": "centered_focus",
+      "classes": "max-w-4xl mx-auto space-y-8"
+    },
+    "paddings": {
+      "container": "p-6 md:p-10 lg:p-12",
+      "card": "p-6 md:p-8"
+    }
+  },
+  "surfaces_and_effects": {
+    "glassmorphism": {
+      "header": "backdrop-blur-xl bg-[#09090B]/80 border-b border-white/5"
+    },
+    "cards": {
+      "default": "bg-[#111115] border border-white/5 rounded-2xl transition-all duration-300",
+      "hover": "hover:border-violet-500/30 hover:shadow-[0_8px_30px_rgba(124,58,237,0.1)]",
+      "active": "border-violet-500/50 shadow-[0_0_15px_rgba(124,58,237,0.2)]"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-gradient-to-r from-violet-600 to-blue-500 text-white font-semibold tracking-wide rounded-lg hover:from-violet-500 hover:to-blue-400 transition-all duration-300 shadow-lg shadow-violet-500/25",
+      "secondary": "bg-[#1A1A22] border border-white/10 text-white hover:bg-[#252530] transition-colors rounded-lg",
+      "ghost": "text-slate-400 hover:text-white hover:bg-white/5 transition-colors rounded-lg"
+    },
+    "inputs": {
+      "default": "bg-[#111115] border border-white/10 rounded-lg text-white placeholder:text-slate-500 focus:border-violet-500 focus:ring-1 focus:ring-violet-500 transition-all",
+      "slider": "accent-violet-500"
+    },
+    "sidebar_link": {
+      "default": "flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:text-white hover:bg-white/5 transition-colors",
+      "active": "flex items-center gap-3 px-4 py-3 rounded-lg text-white bg-gradient-to-r from-violet-600/10 to-blue-500/10 border border-violet-500/20"
+    },
+    "badge": {
+      "free_tier": "bg-violet-500/20 text-violet-300 border border-violet-500/30 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider"
+    }
+  },
+  "animations": {
+    "hover": "transition-all duration-300 ease-out",
+    "page_transition": "animate-in fade-in duration-500",
+    "card_stagger": "animate-in slide-in-from-bottom-4 duration-500"
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "stroke-1.5"
+  },
+  "media": {
+    "images": [
+      {
+        "id": "login_background",
+        "url": "https://images.unsplash.com/photo-1629721270535-c67f2ab1243c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGRhcmslMjBwdXJwbGUlMjBibHVlJTIwZ3JhZGllbnQlMjB0ZXh0dXJlfGVufDB8fHx8MTc3NjM1NjkwMHww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract dark purple and blue gradient texture, used for the login/signup page background with a heavy dark overlay.",
+        "category": "background"
+      },
+      {
+        "id": "empty_state_dashboard",
+        "url": "https://images.unsplash.com/photo-1629721401491-90734ed740dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRhcmslMjBwdXJwbGUlMjBibHVlJTIwZ3JhZGllbnQlMjB0ZXh0dXJlfGVufDB8fHx8MTc3NjM1NjkwMHww&ixlib=rb-4.1.0&q=85",
+        "description": "Subtle dark abstract texture used in dashboard empty state cards or decorative banners.",
+        "category": "texture"
+      }
+    ]
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure all text over gradients maintains a 4.5:1 contrast ratio. Use text-white over primary gradients.",
+    "focus": "focus-visible:ring-2 focus-visible:ring-violet-500 focus-visible:ring-offset-2 focus-visible:ring-offset-[#09090B]",
+    "testing": "All interactive elements must include data-testid attribute (e.g., data-testid='generate-worksheet-button')"
+  },
+  "specific_instructions_for_main_agent": [
+    "The UI is a SaaS platform. Construct a persistent Sidebar layout for Desktop, which turns into a Hamburger/Sheet menu on Mobile.",
+    "Implement the 'Guest Usage' state: Display a small banner or badge in the sidebar saying '3 Free Generations Remaining' if not logged in. Redirect to Sign Up after 3 uses.",
+    "For the Worksheet/Quiz Generators: Use a clean form with a Shadcn Slider for 'Question Count'.",
+    "For the output generated area: Wrap it in a card with a subtle border glow. Include 'Download PDF', 'Export Word', and 'Copy to Clipboard' buttons at the top of the output card.",
+    "Use standard Shadcn UI components but heavily override their classes using the 'surfaces_and_effects' and 'components' classes from this JSON to achieve the dark purple/blue gradient aesthetic.",
+    "Avoid making the whole page a gradient. The page background MUST be solid #09090B. Use the gradient purely for buttons, active borders, and accent text."
+  ]
+}
