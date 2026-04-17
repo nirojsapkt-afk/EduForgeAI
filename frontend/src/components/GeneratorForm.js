@@ -51,15 +51,15 @@ export default function GeneratorForm({ onSubmit, loading, genType, showQuestion
           />
         </div>
 
-        <div className="space-y-2">
+        <div className="space-y-2" data-testid="select-grade-level">
           <Label className="text-slate-300 font-['Manrope'] text-sm font-semibold tracking-wider uppercase">Grade Level</Label>
-          <Select value={gradeLevel} onValueChange={setGradeLevel} required>
-            <SelectTrigger data-testid="select-grade-level" className="bg-[#111115] border-white/10 text-white h-11 focus:ring-violet-500">
+          <Select value={gradeLevel} onValueChange={setGradeLevel}>
+            <SelectTrigger className="bg-[#111115] border-white/10 text-white h-11 focus:ring-violet-500">
               <SelectValue placeholder="Select grade level" />
             </SelectTrigger>
-            <SelectContent className="bg-[#1A1A22] border-white/10">
+            <SelectContent className="bg-[#1A1A22] border-white/10 z-[100]">
               {gradeOptions.map((grade) => (
-                <SelectItem key={grade} value={grade} className="text-slate-300 focus:bg-white/5 focus:text-white">
+                <SelectItem key={grade} value={grade} className="text-slate-300 focus:bg-white/5 focus:text-white cursor-pointer">
                   {grade}
                 </SelectItem>
               ))}
@@ -81,15 +81,15 @@ export default function GeneratorForm({ onSubmit, loading, genType, showQuestion
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div className="space-y-2">
+        <div className="space-y-2" data-testid="select-difficulty">
           <Label className="text-slate-300 font-['Manrope'] text-sm font-semibold tracking-wider uppercase">Difficulty</Label>
           <Select value={difficulty} onValueChange={setDifficulty}>
-            <SelectTrigger data-testid="select-difficulty" className="bg-[#111115] border-white/10 text-white h-11 focus:ring-violet-500">
+            <SelectTrigger className="bg-[#111115] border-white/10 text-white h-11 focus:ring-violet-500">
               <SelectValue />
             </SelectTrigger>
-            <SelectContent className="bg-[#1A1A22] border-white/10">
+            <SelectContent className="bg-[#1A1A22] border-white/10 z-[100]">
               {difficultyOptions.map((opt) => (
-                <SelectItem key={opt.value} value={opt.value} className="text-slate-300 focus:bg-white/5 focus:text-white">
+                <SelectItem key={opt.value} value={opt.value} className="text-slate-300 focus:bg-white/5 focus:text-white cursor-pointer">
                   {opt.label}
                 </SelectItem>
               ))}
